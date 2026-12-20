@@ -116,11 +116,11 @@ Selected repositories for engineering study and experimentation. Refer to each r
 - Edge AI, NPU deployment and inference optimization
 - PCB prototyping, manufacturing and test workflows
 
-## GitHub activity
+## GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=NAK-Kiet&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=C9D1D9&amp;icon_color=8B949E" alt="GitHub statistics"/></a>
-  <a href="https://github.com/NAK-Kiet?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NAK-Kiet&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=C9D1D9&amp;icon_color=8B949E" alt="Repository language statistics"/></a>
+  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=NAK-Kiet&amp;show_icons=true&amp;theme=dark&amp;bg_color=0B1220&amp;hide_border=false&amp;border_color=26364F&amp;title_color=E6EDF3&amp;text_color=C9D1D9&amp;icon_color=8FD3FF&amp;ring_color=8FD3FF&amp;disable_animations=false&amp;custom_title=Mission%20Statistics" alt="GitHub statistics"/></a>
+  <a href="https://github.com/NAK-Kiet?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NAK-Kiet&amp;layout=donut&amp;langs_count=6&amp;theme=dark&amp;bg_color=0B1220&amp;hide_border=false&amp;border_color=26364F&amp;title_color=E6EDF3&amp;text_color=C9D1D9&amp;disable_animations=false&amp;custom_title=Language%20Orbit&amp;icon_color=8B949E" alt="Repository language statistics"/></a>
 </p>
 
 [View native contribution history](https://github.com/NAK-Kiet?tab=overview). Scheduled journal check-ins are automated, not a record of manual engineering work.
