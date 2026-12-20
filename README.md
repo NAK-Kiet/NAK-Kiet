@@ -1,49 +1,88 @@
+<p align="center">
+  <a href="https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Space_topic_image.jpg/1280px-Space_topic_image.jpg" alt="Apollo 8 Earthrise over the lunar horizon" width="100%"/>
+  </a>
+</p>
+<p align="center"><sub>EARTHRISE · APOLLO 8 · 24 DECEMBER 1968 · NASA / Bill Anders · <a href="https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/">Source</a></sub></p>
+
 <h1 align="center">SRENG Rothanak</h1>
-<p align="center"><strong>Electronics &amp; Firmware Engineering · Robotics · UAV Systems · Edge AI</strong></p>
+<h3 align="center">Engineering Beyond Boundaries · Lunar Explorer</h3>
+<p align="center">Electronics &amp; Firmware Engineering · Robotics · UAV Systems · Edge AI</p>
 <p align="center">Phnom Penh, Cambodia</p>
 <p align="center">
-  <a href="https://github.com/NAK-Kiet?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f766e?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories"/></a>
-  <a href="https://orcid.org/0009-0006-5772-5485"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&amp;logo=orcid&amp;logoColor=white" alt="ORCID"/></a>
-  <a href="mailto:rothanaksreng574@gmail.com"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/NAK-Kiet?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories"/></a>
+  <a href="https://orcid.org/0009-0006-5772-5485"><img src="https://img.shields.io/badge/ORCID-484F58?style=for-the-badge&amp;logo=orcid&amp;logoColor=white" alt="ORCID"/></a>
+  <a href="mailto:rothanaksreng574@gmail.com"><img src="https://img.shields.io/badge/Contact-30363D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
 
-> Building practical engineering systems through hardware, firmware, and software integration.
+> Explore the unknown. Engineer the possible.
 
-## About me
+## Mission overview
 
-My background is in electronics and automation engineering, with hands-on experience in embedded firmware, PCB prototyping, robotics, UAV integration, AIoT and computer vision. I am interested in reliable systems that move from a concept to a working prototype, with measured results and clear technical documentation.
+My background is in electronics and automation engineering, with hands-on experience in embedded firmware, PCB prototyping, robotics, UAV integration, AIoT and computer vision. I enjoy developing reliable systems that connect hardware, firmware and software, from concept and simulation to working prototypes and technical documentation.
 
-## Engineering experience
+## Engineering disciplines
 
-| Discipline | Areas of work |
+| Domain | Engineering focus |
 | :--- | :--- |
-| **Electronics & firmware** | Microcontroller firmware, circuit design, PCB development, hardware assembly, integration and troubleshooting |
-| **UAV & robotics R&D** | Flight controller integration, ground control systems, simulation, sensor interfaces, localization and navigation |
-| **AI & edge computing** | Computer vision, inference pipelines, model optimization and streaming systems |
-| **Technical instruction** | PCB design, hands-on electronics projects, assembly and engineering documentation |
+| **Electronics & firmware** | Microcontroller firmware, circuit design, PCB layout, hardware assembly and troubleshooting |
+| **UAV & robotics R&D** | Flight controllers, GCS development, simulation, sensor interfaces, localization and navigation |
+| **AI & edge computing** | Computer vision, inference pipelines, model optimization and streaming |
+| **Technical instruction** | PCB design, hands-on electronics, assembly and engineering documentation |
 
-## Featured engineering work
+## Selected engineering projects
 
-### [GodEye AI](https://github.com/NAK-Kiet/GodEye-AI)
+### Fly.io GCS · Ground control & flight simulation
+
+Ground control software, UAV system integration and simulation workflows. The screenshots below show the Smart City V2 day and night scenes running with PX4 SITL and Gazebo.
+
+<p align="center">
+  <img src="flyio-city-day.jpg" alt="Fly.io GCS Smart City V2 day PX4 SITL simulation" width="49%"/>
+  <img src="flyio-city-night.jpg" alt="Fly.io GCS Smart City V2 night PX4 SITL simulation" width="49%"/>
+</p>
+
+**Technologies:** PX4 · Gazebo · MAVLink · Ground Control Station
+
+*Actual simulation screenshots; not real flight footage.*
+
+### Autonomous UGV · Mobile robotics
+
+Engineering research on a mobile robotic platform, including chassis development, embedded control, sensor integration and autonomous navigation.
+
+<p align="center">
+  <img src="ugv-prototype.jpg" alt="Physical UGV chassis prototype" width="43%"/>
+  <img src="ugv-cad.png" alt="UGV chassis 3D CAD model" width="48%"/>
+</p>
+
+**Technologies:** ROS 2 · Embedded systems · LiDAR · Edge AI
+
+*Physical chassis prototype and 3D CAD render.*
+
+### [GodEye AI](https://github.com/NAK-Kiet/GodEye-AI) · Computer vision
 
 Research into computer vision, live video delivery and dashboard validation on Windows.
 
-<a href="https://github.com/NAK-Kiet/GodEye-AI"><img src="https://raw.githubusercontent.com/NAK-Kiet/GodEye-AI/main/docs/screenshots/dashboard-desktop.png" alt="GodEye AI actual dashboard screenshot with synthetic demonstration data" width="100%"/></a>
+<p align="center"><a href="https://github.com/NAK-Kiet/GodEye-AI"><img src="https://raw.githubusercontent.com/NAK-Kiet/GodEye-AI/main/docs/screenshots/dashboard-desktop.png" alt="GodEye AI dashboard displaying synthetic demonstration data" width="72%"/></a></p>
 
-*Screenshot from the public project repository; the dashboard displays synthetic demonstration data.*
+*Actual software screenshot; the dashboard uses synthetic demonstration data.*
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+**Technologies:** Python · OpenCV · ONNX · FFmpeg
 
 [Repository](https://github.com/NAK-Kiet/GodEye-AI) · [Validation record](https://github.com/NAK-Kiet/GodEye-AI/blob/main/VALIDATION.md)
 
-### Other areas of development
+### ESP32-S3 Mini · PCB & embedded systems
 
-| Area | Scope |
-| :--- | :--- |
-| **Ground control software** | UAV integration, telemetry interfaces, ground control workflows and simulation |
-| **Autonomous mobile robotics** | ROS 2, LiDAR, localization, navigation and embedded control |
-| **PCB development** | Schematic capture, PCB layout, prototyping, assembly and testing |
-| [Kaine Pet](https://github.com/NAK-Kiet/kaine-pet) | Personal companion asset project and animation viewer |
+PCB design and electronics instruction, including schematic capture, component selection, PCB layout and 3D inspection.
+
+<p align="center"><img src="esp32-s3-mini.jpg" alt="AeroByte Academy ESP32-S3 Mini board in KiCad 3D Viewer" width="76%"/></p>
+
+**Technologies:** ESP32-S3 · KiCad · Embedded systems
+
+*Actual KiCad 3D viewer screenshot; not a photograph of a fabricated PCB.*
+
+### [Kaine Pet](https://github.com/NAK-Kiet/kaine-pet)
+
+Personal companion asset project and animation viewer.
 
 ## Engineering toolkit
 
@@ -80,12 +119,13 @@ Selected repositories for engineering study and experimentation. Refer to each r
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=NAK-Kiet&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics"/></a>
-  <a href="https://github.com/NAK-Kiet?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NAK-Kiet&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository language statistics"/></a>
+  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=NAK-Kiet&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=C9D1D9&amp;icon_color=8B949E" alt="GitHub statistics"/></a>
+  <a href="https://github.com/NAK-Kiet?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NAK-Kiet&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=C9D1D9&amp;icon_color=8B949E" alt="Repository language statistics"/></a>
 </p>
 
 [View native contribution history](https://github.com/NAK-Kiet?tab=overview). Scheduled journal check-ins are automated, not a record of manual engineering work.
 
 ---
-<p align="center"><strong>Design · Build · Test · Improve</strong></p>
+<p align="center"><strong>Explore · Engineer · Innovate · Beyond</strong></p>
 <p align="center"><a href="https://github.com/NAK-Kiet">GitHub</a> · <a href="https://orcid.org/0009-0006-5772-5485">ORCID</a> · <a href="mailto:rothanaksreng574@gmail.com">Email</a></p>
+
