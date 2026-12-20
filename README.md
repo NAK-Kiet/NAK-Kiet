@@ -119,9 +119,10 @@ Selected repositories for engineering study and experimentation. Refer to each r
 ## GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=NAK-Kiet&amp;show_icons=true&amp;theme=dark&amp;bg_color=0B1220&amp;hide_border=false&amp;border_color=26364F&amp;title_color=E6EDF3&amp;text_color=C9D1D9&amp;icon_color=8FD3FF&amp;ring_color=8FD3FF&amp;disable_animations=false&amp;custom_title=Mission%20Statistics" alt="GitHub statistics"/></a>
-  <a href="https://github.com/NAK-Kiet?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NAK-Kiet&amp;layout=donut&amp;langs_count=6&amp;theme=dark&amp;bg_color=0B1220&amp;hide_border=false&amp;border_color=26364F&amp;title_color=E6EDF3&amp;text_color=C9D1D9&amp;disable_animations=false&amp;custom_title=Language%20Orbit&amp;icon_color=8B949E" alt="Repository language statistics"/></a>
+  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="lunar-mission-control.svg" width="100%" alt="Lunar Mission Control: GitHub statistics snapshot, December 20, 2026, with an animated orbital satellite and contribution timeline"/></a>
 </p>
+
+*Dashboard figures are a dated snapshot. For up-to-date counts, use the native GitHub contribution graph below.*
 
 [View native contribution history](https://github.com/NAK-Kiet?tab=overview). Scheduled journal check-ins are automated, not a record of manual engineering work.
 
