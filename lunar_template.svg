@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img" aria-labelledby="title desc">
+<title id="title">Lunar Mission Control</title>
+<desc id="desc">{{DESC}}</desc>
+<defs>
+ <radialGradient id="bg" cx="85%" cy="30%" r="90%"><stop stop-color="#142b48"/><stop offset=".66" stop-color="#0c1627"/><stop offset="1" stop-color="#070e19"/></radialGradient>
+ <radialGradient id="moon" cx="32%" cy="28%" r="75%"><stop stop-color="#cedcec"/><stop offset=".45" stop-color="#8dabc8"/><stop offset=".82" stop-color="#4c6884"/><stop offset="1" stop-color="#15263c"/></radialGradient>
+ <linearGradient id="signal"><stop stop-color="#70c8ff"/><stop offset="1" stop-color="#254664" stop-opacity="0"/></linearGradient>
+ <linearGradient id="bars" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#2c668e"/><stop offset="1" stop-color="#8ddcff"/></linearGradient>
+ <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .txt{font-family:Arial,Helvetica,sans-serif;fill:#e4efff}
+ .mono{font-family:Consolas,'Courier New',monospace;fill:#a3bad2}
+ .orbit-motion{transform-origin:647px 197px;animation:orbit-spin 11s linear infinite}
+ .pulse{animation:signal-travel 4s ease-in-out infinite}
+ .scan{animation:sweep 7s linear infinite}
+ @keyframes orbit-spin{to{transform:rotate(360deg)}}
+ @keyframes signal-travel{0%,100%{transform:translateX(0);opacity:.6}50%{transform:translateX(325px);opacity:1}}
+ @keyframes sweep{0%{transform:translateX(0);opacity:.1}20%,80%{opacity:.85}100%{transform:translateX(798px);opacity:.1}}
+ @media(prefers-reduced-motion:reduce){.orbit-motion,.pulse,.scan{animation:none}}
+ </style>
+</defs>
+<rect x=".5" y=".5" width="859" height="469" rx="16" fill="url(#bg)" stroke="#263a53"/>
+<g fill="#a0c5ee" opacity=".28"><circle cx="786" cy="98" r="1.1"/><circle cx="772" cy="275" r="1.1"/><circle cx="751" cy="117" r=".9"/><circle cx="460" cy="99" r="1.1"/><circle cx="831" cy="293" r=".8"/><circle cx="529" cy="32" r="1"/><circle cx="692" cy="80" r=".7"/><circle cx="488" cy="275" r=".7"/></g>
+<text class="mono" x="30" y="27" fill="#79acd3" font-size="11" letter-spacing="2">NAK-KIET / GITHUB</text>
+<text class="txt" x="30" y="61" font-size="31" font-weight="600" letter-spacing="-.8">Lunar Mission Control</text>
+<text class="mono" x="30" y="80" font-size="12">Engineering activity · {{MONTH}}</text>
+<circle cx="807" cy="48" r="23" fill="url(#moon)" filter="url(#glow)"/><g fill="#4a6079" opacity=".37"><circle cx="800" cy="40" r="6"/><circle cx="813" cy="54" r="7"/><circle cx="794" cy="58" r="4"/></g>
+<path d="M30 98H830M410 117V310M30 326H830M30 434H830" stroke="#263a53" fill="none"/>
+<text class="mono" x="30" y="133" font-size="13">Contributions · last year</text>
+<text x="27" y="221" font-family="Consolas,'Courier New',monospace" font-size="88" font-weight="bold" letter-spacing="-5" fill="#9cd5ff">{{TOTAL}}</text>
+<path d="M30 234H380" stroke="url(#signal)"/>
+<circle class="pulse" cx="30" cy="234" r="3" fill="#bbecff" filter="url(#glow)"/>
+<g class="mono" font-size="12">
+<text x="30" y="275" fill="#e3f2ff" font-size="27">{{COMMITS}}</text><text x="30" y="295">Year commits</text>
+<text x="163" y="275" fill="#e3f2ff" font-size="27">{{STARS}}</text><text x="163" y="295">Stars earned</text>
+<text x="295" y="275" fill="#e3f2ff" font-size="27">{{ISSUES}}</text><text x="295" y="295">Issues</text>
+</g>
+<text class="txt" x="433" y="129" font-size="15" font-weight="600">Language orbit</text>
+<circle cx="647" cy="197" r="74" stroke="#395b7d" stroke-dasharray="3 5" fill="none"/>
+<circle cx="647" cy="197" r="65" stroke="#395b7d" opacity=".35" fill="none"/>
+<g class="orbit-motion"><circle cx="647" cy="123" r="3.8" fill="#d5f3ff" filter="url(#glow)"/></g>
+<g transform="rotate(-90 647 197)">
+{{DONUT}}
+</g><text class="mono" x="647" y="188" text-anchor="middle" font-size="10" letter-spacing="1">{{TOP_LANG}}</text><text class="mono" x="647" y="217" text-anchor="middle" fill="#e7f6ff" font-size="27">{{TOP_PCT}}</text>
+{{LEGEND}}
+<text class="txt" x="30" y="350" font-size="15" font-weight="600">Contribution timeline</text><text class="mono" x="830" y="350" text-anchor="end" font-size="12">{{RANGE}}</text>
+{{TIMELINE}}
+<g class="scan"><path d="M30 374V411" stroke="#99dcff" stroke-opacity=".85" filter="url(#glow)"/></g><text class="mono" x="30" y="455" font-size="11">GitHub snapshot · {{DATE}}</text><text class="mono" x="830" y="455" text-anchor="end" font-size="11">Journal check-ins may be automated</text></svg>
