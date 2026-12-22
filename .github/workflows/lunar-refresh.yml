@@ -1,0 +1,58 @@
+name: Refresh Lunar Mission Control
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lunar-refresh.yml'
+  schedule:
+    - cron: '17 1 * * *' # 08:17 Cambodia time (UTC+7)
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish refreshed SVG (unchecked = read-only validation)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lunar-profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'NAK-Kiet/NAK-Kiet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout profile main branch
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Run offline tests
+        run: python3 -m unittest test_lunar_refresh.py -v
+      - name: Validate real GitHub data without publishing
+        if: github.event_name == 'workflow_dispatch' && !inputs.publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 lunar_refresh.py --dry-run
+      - name: Generate snapshot
+        if: github.event_name == 'schedule' || github.event_name == 'push' || inputs.publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 lunar_refresh.py
+      - name: Commit SVG only if changed
+        if: github.event_name == 'schedule' || github.event_name == 'push' || inputs.publish
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- lunar-mission-control.svg; then
+            echo "No dashboard changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- lunar-mission-control.svg
+          git commit -m "chore: refresh Lunar Mission Control [automated]"
+          git push origin HEAD:main
