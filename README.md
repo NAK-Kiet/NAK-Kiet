@@ -119,10 +119,10 @@ Selected repositories for engineering study and experimentation. Refer to each r
 ## GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="lunar-mission-control.svg" width="100%" alt="Lunar Mission Control: GitHub statistics snapshot, December 20, 2026, with an animated orbital satellite and contribution timeline"/></a>
+  <a href="https://github.com/NAK-Kiet?tab=overview"><img src="lunar-mission-control.svg" width="100%" alt="Lunar Mission Control: GitHub statistics with an animated orbital satellite and contribution timeline"/></a>
 </p>
 
-*Dashboard figures are a dated snapshot. For up-to-date counts, use the native GitHub contribution graph below.*
+*Dashboard figures refresh daily when the workflow succeeds; the last successful snapshot date is on the card. Commit counts cover the last year; language and star statistics cover owned public non-fork repositories. The native GitHub contribution graph remains the live reference.*
 
 [View native contribution history](https://github.com/NAK-Kiet?tab=overview). Scheduled journal check-ins are automated, not a record of manual engineering work.
 
