@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470" role="img" aria-labelledby="title desc">
 <title id="title">Lunar Mission Control</title>
-<desc id="desc">GitHub snapshot December 20, 2026: 185 contributions over the last year, 70 public commits, 2 stars, 7 issues. Python 85.06%, PowerShell 5.04%, C 3.26%, JavaScript 3.23%, CSS 1.90%, HTML 1.51%. December 14–19 contributions: 5, 5, 6, 0, 0, 6. Moving satellite and scanning light are decorative.</desc>
+<desc id="desc">GitHub snapshot 2026-12-22 UTC: 189 visible contributions over the last year, 74 visible commit contributions over the last year, 2 stars on owned public non-fork repositories, 7 public issues authored. Language bytes across owned public non-fork repositories: Python 85.08%, PowerShell 4.91%, C 3.18%, JavaScript 3.14%, CSS 1.85%, Other 1.84%. Last six complete UTC days: 2026-12-16: 6, 2026-12-17: 0, 2026-12-18: 0, 2026-12-19: 6, 2026-12-20: 10, 2026-12-21: 1. Moving satellite and scanning light are decorative. Journal check-ins may be automated.</desc>
 <defs>
  <radialGradient id="bg" cx="85%" cy="30%" r="90%"><stop stop-color="#142b48"/><stop offset=".66" stop-color="#0c1627"/><stop offset="1" stop-color="#070e19"/></radialGradient>
  <radialGradient id="moon" cx="32%" cy="28%" r="75%"><stop stop-color="#cedcec"/><stop offset=".45" stop-color="#8dabc8"/><stop offset=".82" stop-color="#4c6884"/><stop offset="1" stop-color="#15263c"/></radialGradient>
@@ -27,11 +27,11 @@
 <circle cx="807" cy="48" r="23" fill="url(#moon)" filter="url(#glow)"/><g fill="#4a6079" opacity=".37"><circle cx="800" cy="40" r="6"/><circle cx="813" cy="54" r="7"/><circle cx="794" cy="58" r="4"/></g>
 <path d="M30 98H830M410 117V310M30 326H830M30 434H830" stroke="#263a53" fill="none"/>
 <text class="mono" x="30" y="133" font-size="13">Contributions · last year</text>
-<text x="27" y="221" font-family="Consolas,'Courier New',monospace" font-size="88" font-weight="bold" letter-spacing="-5" fill="#9cd5ff">185</text>
+<text x="27" y="221" font-family="Consolas,'Courier New',monospace" font-size="88" font-weight="bold" letter-spacing="-5" fill="#9cd5ff">189</text>
 <path d="M30 234H380" stroke="url(#signal)"/>
 <circle class="pulse" cx="30" cy="234" r="3" fill="#bbecff" filter="url(#glow)"/>
 <g class="mono" font-size="12">
-<text x="30" y="275" fill="#e3f2ff" font-size="27">70</text><text x="30" y="295">Public commits</text>
+<text x="30" y="275" fill="#e3f2ff" font-size="27">74</text><text x="30" y="295">Year commits</text>
 <text x="163" y="275" fill="#e3f2ff" font-size="27">2</text><text x="163" y="295">Stars earned</text>
 <text x="295" y="275" fill="#e3f2ff" font-size="27">7</text><text x="295" y="295">Issues</text>
 </g>
@@ -40,34 +40,34 @@
 <circle cx="647" cy="197" r="65" stroke="#395b7d" opacity=".35" fill="none"/>
 <g class="orbit-motion"><circle cx="647" cy="123" r="3.8" fill="#d5f3ff" filter="url(#glow)"/></g>
 <g transform="rotate(-90 647 197)">
-<circle cx="647" cy="197" r="50" fill="none" stroke="#64baff" stroke-width="14" stroke-dasharray="267.2239 46.9354" stroke-dashoffset="-0.0000"/>
-<circle cx="647" cy="197" r="50" fill="none" stroke="#6078e5" stroke-width="14" stroke-dasharray="15.8336 298.3256" stroke-dashoffset="-267.2239"/>
-<circle cx="647" cy="197" r="50" fill="none" stroke="#9daec5" stroke-width="14" stroke-dasharray="10.2416 303.9177" stroke-dashoffset="-283.0575"/>
-<circle cx="647" cy="197" r="50" fill="none" stroke="#f1d16c" stroke-width="14" stroke-dasharray="10.1473 304.0119" stroke-dashoffset="-293.2991"/>
-<circle cx="647" cy="197" r="50" fill="none" stroke="#b49aff" stroke-width="14" stroke-dasharray="5.9690 308.1902" stroke-dashoffset="-303.4464"/>
-<circle cx="647" cy="197" r="50" fill="none" stroke="#ff876e" stroke-width="14" stroke-dasharray="4.7438 309.4155" stroke-dashoffset="-309.4155"/>
+<circle cx="647" cy="197" r="50" fill="none" stroke="#64baff" stroke-width="14" stroke-dasharray="267.2984 46.8609" stroke-dashoffset="-0.0000"/>
+<circle cx="647" cy="197" r="50" fill="none" stroke="#6078e5" stroke-width="14" stroke-dasharray="15.4137 298.7455" stroke-dashoffset="-267.2984"/>
+<circle cx="647" cy="197" r="50" fill="none" stroke="#9daec5" stroke-width="14" stroke-dasharray="9.9755 304.1838" stroke-dashoffset="-282.7121"/>
+<circle cx="647" cy="197" r="50" fill="none" stroke="#f1d16c" stroke-width="14" stroke-dasharray="9.8745 304.2848" stroke-dashoffset="-292.6876"/>
+<circle cx="647" cy="197" r="50" fill="none" stroke="#b49aff" stroke-width="14" stroke-dasharray="5.8216 308.3377" stroke-dashoffset="-302.5621"/>
+<circle cx="647" cy="197" r="50" fill="none" stroke="#ff876e" stroke-width="14" stroke-dasharray="5.7756 308.3837" stroke-dashoffset="-308.3837"/>
 </g><text class="mono" x="647" y="188" text-anchor="middle" font-size="10" letter-spacing="1">PYTHON</text><text class="mono" x="647" y="217" text-anchor="middle" fill="#e7f6ff" font-size="27">85%</text>
-<circle cx="437" cy="283" r="3.7" fill="#64baff"/><text class="txt" x="446" y="287" font-size="11">Python</text><text class="mono" x="552" y="287" text-anchor="end" font-size="11">85.06%</text>
-<circle cx="572" cy="283" r="3.7" fill="#6078e5"/><text class="txt" x="581" y="287" font-size="11">PowerShell</text><text class="mono" x="687" y="287" text-anchor="end" font-size="11">5.04%</text>
-<circle cx="707" cy="283" r="3.7" fill="#9daec5"/><text class="txt" x="716" y="287" font-size="11">C</text><text class="mono" x="822" y="287" text-anchor="end" font-size="11">3.26%</text>
-<circle cx="437" cy="303" r="3.7" fill="#f1d16c"/><text class="txt" x="446" y="307" font-size="11">JavaScript</text><text class="mono" x="552" y="307" text-anchor="end" font-size="11">3.23%</text>
-<circle cx="572" cy="303" r="3.7" fill="#b49aff"/><text class="txt" x="581" y="307" font-size="11">CSS</text><text class="mono" x="687" y="307" text-anchor="end" font-size="11">1.90%</text>
-<circle cx="707" cy="303" r="3.7" fill="#ff876e"/><text class="txt" x="716" y="307" font-size="11">HTML</text><text class="mono" x="822" y="307" text-anchor="end" font-size="11">1.51%</text>
-<text class="txt" x="30" y="350" font-size="15" font-weight="600">Contribution timeline</text><text class="mono" x="830" y="350" text-anchor="end" font-size="12">Dec 14–19</text>
-<text class="mono" x="92" y="368" text-anchor="middle" font-size="11">5</text><rect x="30" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
-<rect x="30" y="380.17" width="125" height="30.83" rx="2" fill="url(#bars)"/>
-<text class="mono" x="92" y="427" text-anchor="middle" font-size="11">14</text>
-<text class="mono" x="227" y="368" text-anchor="middle" font-size="11">5</text><rect x="165" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
-<rect x="165" y="380.17" width="125" height="30.83" rx="2" fill="url(#bars)"/>
-<text class="mono" x="227" y="427" text-anchor="middle" font-size="11">15</text>
-<text class="mono" x="362" y="368" text-anchor="middle" font-size="11">6</text><rect x="300" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
-<rect x="300" y="374.00" width="125" height="37.00" rx="2" fill="url(#bars)"/>
-<text class="mono" x="362" y="427" text-anchor="middle" font-size="11">16</text>
-<text class="mono" x="497" y="368" text-anchor="middle" font-size="11">0</text><rect x="435" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
-<text class="mono" x="497" y="427" text-anchor="middle" font-size="11">17</text>
-<text class="mono" x="632" y="368" text-anchor="middle" font-size="11">0</text><rect x="570" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
-<text class="mono" x="632" y="427" text-anchor="middle" font-size="11">18</text>
-<text class="mono" x="767" y="368" text-anchor="middle" font-size="11">6</text><rect x="705" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
-<rect x="705" y="374.00" width="125" height="37.00" rx="2" fill="url(#bars)"/>
-<text class="mono" x="767" y="427" text-anchor="middle" font-size="11">19</text>
-<g class="scan"><path d="M30 374V411" stroke="#99dcff" stroke-opacity=".85" filter="url(#glow)"/></g><text class="mono" x="30" y="455" font-size="11">GitHub snapshot · Dec 20, 2026</text><text class="mono" x="830" y="455" text-anchor="end" font-size="11">Journal check-ins may be automated</text></svg>
+<circle cx="437" cy="283" r="3.7" fill="#64baff"/><text class="txt" x="446" y="287" font-size="11">Python</text><text class="mono" x="552" y="287" text-anchor="end" font-size="11">85.08%</text>
+<circle cx="572" cy="283" r="3.7" fill="#6078e5"/><text class="txt" x="581" y="287" font-size="11">PowerShell</text><text class="mono" x="687" y="287" text-anchor="end" font-size="11">4.91%</text>
+<circle cx="707" cy="283" r="3.7" fill="#9daec5"/><text class="txt" x="716" y="287" font-size="11">C</text><text class="mono" x="822" y="287" text-anchor="end" font-size="11">3.18%</text>
+<circle cx="437" cy="303" r="3.7" fill="#f1d16c"/><text class="txt" x="446" y="307" font-size="11">JavaScript</text><text class="mono" x="552" y="307" text-anchor="end" font-size="11">3.14%</text>
+<circle cx="572" cy="303" r="3.7" fill="#b49aff"/><text class="txt" x="581" y="307" font-size="11">CSS</text><text class="mono" x="687" y="307" text-anchor="end" font-size="11">1.85%</text>
+<circle cx="707" cy="303" r="3.7" fill="#ff876e"/><text class="txt" x="716" y="307" font-size="11">Other</text><text class="mono" x="822" y="307" text-anchor="end" font-size="11">1.84%</text>
+<text class="txt" x="30" y="350" font-size="15" font-weight="600">Contribution timeline</text><text class="mono" x="830" y="350" text-anchor="end" font-size="12">Dec 16–21</text>
+<text class="mono" x="92" y="368" text-anchor="middle" font-size="11">6</text><rect x="30" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
+<rect x="30" y="388.80" width="125" height="22.20" rx="2" fill="url(#bars)"/>
+<text class="mono" x="92" y="427" text-anchor="middle" font-size="11">16</text>
+<text class="mono" x="227" y="368" text-anchor="middle" font-size="11">0</text><rect x="165" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
+<text class="mono" x="227" y="427" text-anchor="middle" font-size="11">17</text>
+<text class="mono" x="362" y="368" text-anchor="middle" font-size="11">0</text><rect x="300" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
+<text class="mono" x="362" y="427" text-anchor="middle" font-size="11">18</text>
+<text class="mono" x="497" y="368" text-anchor="middle" font-size="11">6</text><rect x="435" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
+<rect x="435" y="388.80" width="125" height="22.20" rx="2" fill="url(#bars)"/>
+<text class="mono" x="497" y="427" text-anchor="middle" font-size="11">19</text>
+<text class="mono" x="632" y="368" text-anchor="middle" font-size="11">10</text><rect x="570" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
+<rect x="570" y="374.00" width="125" height="37.00" rx="2" fill="url(#bars)"/>
+<text class="mono" x="632" y="427" text-anchor="middle" font-size="11">20</text>
+<text class="mono" x="767" y="368" text-anchor="middle" font-size="11">1</text><rect x="705" y="374" width="125" height="37" rx="2" fill="#123049" opacity=".7"/>
+<rect x="705" y="407.30" width="125" height="3.70" rx="2" fill="url(#bars)"/>
+<text class="mono" x="767" y="427" text-anchor="middle" font-size="11">21</text>
+<g class="scan"><path d="M30 374V411" stroke="#99dcff" stroke-opacity=".85" filter="url(#glow)"/></g><text class="mono" x="30" y="455" font-size="11">GitHub snapshot · Dec 22, 2026</text><text class="mono" x="830" y="455" text-anchor="end" font-size="11">Journal check-ins may be automated</text></svg>
